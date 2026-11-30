@@ -16,7 +16,7 @@
   <link rel="canonical" href="https://theblackcat98.github.io/Online-Tools/">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="stylesheet" href="css/style.css?v=12">
-  <link rel="stylesheet" href="css/catalog.css?v=1">
+  <link rel="stylesheet" href="css/catalog.css?v=2">
   <title>Online Tools</title>
   <script>
     if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
@@ -58,26 +58,29 @@
   <main class="container catalog-main" id="main">
     <section class="catalog-intro" aria-labelledby="page-title">
       <h1 id="page-title">Find the tool you need.</h1>
-      <p>Browse 84 browser-based utilities for hashes and checksums, encoding and escaping, image conversion, and more.</p>
+      <p>Browse 84 tools for hashes, encoding, and image conversion.</p>
     </section>
     <section class="catalog-controls" data-catalog-controls aria-label="Find and filter tools" hidden>
       <label class="catalog-search-label" for="tool-search">Search tools</label>
       <div class="catalog-search-wrap">
         <svg class="catalog-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        <input class="catalog-search" id="tool-search" type="search" autocomplete="off" placeholder="Try SHA-256, Base64, or image">
+        <input class="catalog-search" id="tool-search" type="search" autocomplete="off" placeholder="Search tools or algorithms">
       </div>
       <span class="catalog-filter-label">Browse by category</span>
-      <div class="catalog-filters" role="group" aria-label="Filter tools by category">
+      <div class="catalog-filters" role="group" aria-label="Catalog filters">
           <button class="catalog-filter" type="button" data-filter="all" aria-pressed="true">All tools <span class="catalog-filter-count" aria-hidden="true">84</span></button>
-          <button class="catalog-filter" type="button" data-filter="image" aria-pressed="false">Image and graphics <span class="catalog-filter-count" aria-hidden="true">4</span></button>
-          <button class="catalog-filter" type="button" data-filter="encoding" aria-pressed="false">Encoding and escaping <span class="catalog-filter-count" aria-hidden="true">16</span></button>
-          <button class="catalog-filter" type="button" data-filter="hash" aria-pressed="false">Hashes and checksums <span class="catalog-filter-count" aria-hidden="true">61</span></button>
-          <button class="catalog-filter" type="button" data-filter="other" aria-pressed="false">Other <span class="catalog-filter-count" aria-hidden="true">1</span></button>
-          <button class="catalog-filter" type="button" data-filter="moved" aria-pressed="false">Moved to TheBlackCat <span class="catalog-filter-count" aria-hidden="true">2</span></button>
+          <button class="catalog-filter-toggle" id="catalog-filter-toggle" type="button" aria-controls="catalog-category-filters" aria-expanded="false">Filter</button>
+          <div class="catalog-category-filters" id="catalog-category-filters" role="group" aria-label="Filter by category">
+            <button class="catalog-filter" type="button" data-filter="image" aria-pressed="false">Image and graphics <span class="catalog-filter-count" aria-hidden="true">4</span></button>
+            <button class="catalog-filter" type="button" data-filter="encoding" aria-pressed="false">Encoding and escaping <span class="catalog-filter-count" aria-hidden="true">16</span></button>
+            <button class="catalog-filter" type="button" data-filter="hash" aria-pressed="false">Hashes and checksums <span class="catalog-filter-count" aria-hidden="true">61</span></button>
+            <button class="catalog-filter" type="button" data-filter="other" aria-pressed="false">Other <span class="catalog-filter-count" aria-hidden="true">1</span></button>
+            <button class="catalog-filter" type="button" data-filter="moved" aria-pressed="false">Moved to TheBlackCat <span class="catalog-filter-count" aria-hidden="true">2</span></button>
+          </div>
       </div>
       <div class="catalog-result-row">
         <p class="catalog-result-count" id="catalog-result-count" role="status" aria-live="polite">Showing 84 tools</p>
-        <button class="catalog-clear" id="catalog-clear" type="button" hidden>Clear search and filters</button>
+        <button class="catalog-clear" id="catalog-clear" type="button" aria-label="Clear search and filters" hidden>Clear filters</button>
       </div>
     </section>
     <noscript><p>All tools are listed below. Enable JavaScript to search and filter the catalog.</p></noscript>

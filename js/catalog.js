@@ -7,6 +7,8 @@
   const count = document.querySelector('#catalog-result-count');
   const clear = document.querySelector('#catalog-clear');
   const emptyState = document.querySelector('#catalog-empty');
+  const filterToggle = document.querySelector('#catalog-filter-toggle');
+  const categoryFilters = document.querySelector('#catalog-category-filters');
   const total = cards.length;
   let activeCategory = 'all';
 
@@ -36,7 +38,9 @@
       section.hidden = !sectionVisible;
     }
 
-    count.textContent = `Showing ${formatCount(visibleCount)}${visibleCount === total ? '' : ` of ${formatCount(total)}`}`;
+    count.textContent = visibleCount === total
+      ? `Showing ${formatCount(visibleCount)}`
+      : `Showing ${visibleCount} of ${total} tools`;
     if (emptyState) emptyState.hidden = visibleCount !== 0;
     if (clear) clear.hidden = !query && activeCategory === 'all';
   }
@@ -51,6 +55,12 @@
       applyFilters();
     });
   }
+
+  filterToggle?.addEventListener('click', () => {
+    const expanded = filterToggle.getAttribute('aria-expanded') === 'true';
+    filterToggle.setAttribute('aria-expanded', String(!expanded));
+    categoryFilters?.classList.toggle('is-open', !expanded);
+  });
 
   search.addEventListener('input', applyFilters);
   clear?.addEventListener('click', () => {
