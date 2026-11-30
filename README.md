@@ -4,6 +4,8 @@ Small browser utilities, hosted on GitHub Pages: https://theblackcat98.github.io
 
 Every tool is a static HTML page that runs in the browser. There is no server component, and the pages contain no `fetch` or `XMLHttpRequest` calls. The site root (`index.html`) links to all of them.
 
+![Online Tools catalog preview](images/catalog-preview.png)
+
 ## Image and graphics
 
 | Tool | What it does |

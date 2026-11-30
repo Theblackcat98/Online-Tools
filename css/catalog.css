@@ -1,0 +1,535 @@
+/* The catalog extends the existing blue-gray Online Tools system without changing tool-page styles. */
+.catalog-header {
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.catalog-header__inner {
+  min-height: 64px;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.catalog-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--ink) !important;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.catalog-brand img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.catalog-repo-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.5rem;
+  color: var(--mut) !important;
+  font-weight: 500;
+}
+
+.catalog-repo-link:hover {
+  color: var(--acc) !important;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 20;
+  transform: translateY(-160%);
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  background: var(--acc-bg);
+  color: var(--acc-ink) !important;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.catalog-main {
+  max-width: 1240px;
+  padding: 2.5rem 1.25rem 2rem;
+}
+
+.catalog-intro {
+  max-width: 760px;
+  margin: 0 0 1.75rem;
+}
+
+.catalog-intro h1 {
+  max-width: 16ch;
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 3.65rem);
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.catalog-intro p {
+  max-width: 66ch;
+  margin: 0.9rem 0 0;
+  color: var(--mut);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.catalog-controls {
+  margin: 1.75rem 0 2.5rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+
+.catalog-search-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.catalog-search-wrap {
+  position: relative;
+}
+
+.catalog-search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  color: var(--faint);
+  pointer-events: none;
+}
+
+.catalog-search {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.65rem 0.8rem 0.65rem 2.65rem;
+  border-radius: 10px;
+  background: var(--panel-2);
+  color: var(--ink);
+}
+
+.catalog-search::placeholder {
+  color: var(--mut);
+  opacity: 1;
+}
+
+.catalog-filter-label {
+  display: block;
+  margin: 1rem 0 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.catalog-filter-toggle {
+  display: none;
+}
+
+.catalog-category-filters {
+  display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.catalog-filter {
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  background: var(--panel-2);
+  color: var(--mut);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.catalog-filter:hover {
+  border-color: var(--acc);
+  color: var(--ink);
+}
+
+.catalog-filter[aria-pressed="true"] {
+  border-color: var(--acc-bg);
+  background: var(--acc-bg);
+  color: var(--acc-ink);
+}
+
+.catalog-filter-count {
+  display: inline-block;
+  min-width: 1.2em;
+  margin-left: 0.25rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+
+.catalog-result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.9rem;
+  color: var(--mut);
+  font-size: 0.9rem;
+}
+
+.catalog-result-count {
+  margin: 0;
+}
+
+.catalog-clear {
+  min-height: 40px;
+  padding: 0.35rem 0.6rem;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--acc);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.catalog-clear:hover {
+  background: var(--chip);
+  color: var(--acc-hover);
+}
+
+.catalog-section {
+  margin-top: 2.75rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.catalog-section:first-child {
+  margin-top: 0;
+}
+
+.catalog-section__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.catalog-section h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.catalog-section__count {
+  color: var(--mut);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tool-card {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel-2);
+  color: var(--ink) !important;
+  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.tool-card[hidden],
+.catalog-empty[hidden] {
+  display: none;
+}
+
+.tool-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-2);
+  box-shadow: 0 8px 20px rgba(29, 31, 36, 0.12);
+  color: var(--ink) !important;
+}
+
+.tool-card:focus-visible {
+  outline: 3px solid var(--acc);
+  outline-offset: 3px;
+}
+
+.tool-card__preview {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: var(--chip);
+  object-fit: cover;
+  object-position: top center;
+  border-bottom: 1px solid var(--line);
+}
+
+.tool-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.tool-card__family {
+  margin-bottom: 0.35rem;
+  color: var(--mut);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.035em;
+}
+
+.tool-card__title {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.25;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.tool-card__description {
+  margin: 0.45rem 0 0;
+  color: var(--mut);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.catalog-empty {
+  margin: 1.5rem 0 0;
+  padding: 1.5rem;
+  border: 1px dashed var(--line-2);
+  border-radius: 12px;
+  background: var(--panel);
+  text-align: center;
+}
+
+.catalog-empty h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.catalog-empty p {
+  margin: 0.4rem 0 0;
+  color: var(--mut);
+}
+
+.catalog-footer {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--mut);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.catalog-footer a {
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .catalog-header__inner {
+    min-height: 52px;
+    padding-inline: 0.9rem;
+  }
+  .catalog-main {
+    padding: 1.25rem 0.9rem 1.5rem;
+  }
+  .catalog-intro {
+    margin-bottom: 0.8rem;
+  }
+  .catalog-intro h1 {
+    font-size: clamp(1.9rem, 9vw, 2.4rem);
+  }
+  .catalog-intro p {
+    margin-top: 0.5rem;
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+  .catalog-controls {
+    margin: 1rem 0 1.6rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+  .catalog-search-label {
+    margin-bottom: 0.35rem;
+    font-size: 0.88rem;
+  }
+  .catalog-search {
+    min-height: 46px;
+  }
+  .catalog-filter-label {
+    display: none;
+  }
+  .catalog-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.65rem;
+  }
+  .catalog-filters > [data-filter="all"] {
+    flex: 0 0 auto;
+  }
+  .catalog-filter-toggle {
+    min-width: 0;
+    min-height: 44px;
+    display: inline-flex;
+    flex: 1 1 0;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: var(--panel-2);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .catalog-filter-toggle[aria-expanded="true"] {
+    border-color: var(--acc);
+    background: var(--chip);
+  }
+  .catalog-category-filters {
+    display: none;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .catalog-category-filters.is-open {
+    display: flex;
+  }
+  .catalog-category-filters .catalog-filter {
+    min-width: 0;
+    flex: 1 1 calc(50% - 0.2rem);
+    padding-inline: 0.65rem;
+    text-align: left;
+    font-size: 0.85rem;
+  }
+  .catalog-result-row {
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .catalog-clear {
+    min-height: 44px;
+    padding-inline: 0.55rem;
+    white-space: nowrap;
+  }
+  .catalog-section {
+    margin-top: 1.65rem;
+  }
+  .catalog-grid {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+  .tool-card {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: center;
+    min-height: 84px;
+    padding: 0.55rem;
+    border-radius: 12px;
+  }
+  .tool-card__preview {
+    width: 64px;
+    height: 64px;
+    aspect-ratio: 1;
+    align-self: center;
+    border: 0;
+    border-bottom: 0;
+    border-radius: 8px;
+  }
+  .tool-card__body {
+    min-width: 0;
+    justify-content: center;
+    padding: 0 0 0 0.7rem;
+  }
+  .tool-card__family {
+    max-width: 100%;
+    margin-bottom: 0.15rem;
+    overflow: hidden;
+    font-size: 0.7rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .tool-card__title {
+    font-size: 0.98rem;
+    line-height: 1.18;
+  }
+  .tool-card__description {
+    display: -webkit-box;
+    overflow: hidden;
+    margin-top: 0.25rem;
+    font-size: 0.78rem;
+    line-height: 1.35;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}
+@media (max-width: 360px) {
+  .catalog-header__inner {
+    gap: 0.5rem;
+  }
+  .catalog-brand {
+    font-size: 0.98rem;
+  }
+  .catalog-repo-link {
+    font-size: 0.8rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+
+  .catalog-filter,
+  .tool-card {
+    transition: none;
+  }
+
+  .tool-card:hover {
+    transform: none;
+  }
+}

@@ -1,43 +1,809 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta http-equiv="content-language" content="en"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Online Tools</title><meta name="keywords" content="online,md5,sha1,sha256,sha,sha512,sha3,keccak,shake,base64,base32,syntax highlight,crc-32,crc-16,md2,md4,htmlencode,htmldecode,urlencode,urldecode"><meta name="author" content="theblackcat98"><meta name="copyright" content="theblackcat98"><meta name="description" content="Online tools provides many hash, encode, decode and other functions. including md5, sha256, sha512, sha3, keccak, base64, base32, syntax highlight, crc and more."><meta property="og:type" content="website"><meta property="og:title" content="Online Tools"><meta property="og:url" content="https://theblackcat98.github.io/online-tools/"><meta property="og:site_name" content="Online Tools"><meta property="og:description" content="Online tools provides many hash, encode, decode and other functions. including md5, sha256, sha512, sha3, keccak, base64, base32, syntax highlight, crc and more."><meta property="og:locale" content="en"><meta property="og:image" content="https://theblackcat98.github.io/online-tools/images/logo.png"><meta property="article:author" content="theblackcat98"><meta property="article:tag" content="online,md5,sha1,sha256,sha,sha512,sha3,keccak,shake,base64,base32,syntax highlight,crc-32,crc-16,md2,md4,htmlencode,htmldecode,urlencode,urldecode"><meta property="twitter:card" content="summary"><meta property="twitter:image" content="https://theblackcat98.github.io/online-tools/images/logo.png"><link rel="canonical" href="https://theblackcat98.github.io/online-tools/"><link rel="icon" type="image/x-icon" href="favicon.ico"><script>if (location.hostname != 'localhost') {
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-WT6N5R6W6Z');
-}
-
-var delayScripts = [];
-var waitLoadCount = 0;
-(function () {
-  var gaUrl = 'https://www.googletagmanager.com/gtag/js?id=G-WT6N5R6W6Z';
-
-  function initGTMOnEvent(e) {
-    document.removeEventListener(event.type, initGTMOnEvent);
-    initGTM();
-  }
-
-  function initGTM() {
-    if (window.gtmDidInit) {
-      return;
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse 84 browser-based utilities for hashes, checksums, encoding, escaping, and image conversion.">
+  <meta name="author" content="theblackcat98">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Online Tools">
+  <meta property="og:url" content="https://theblackcat98.github.io/Online-Tools/">
+  <meta property="og:site_name" content="Online Tools">
+  <meta property="og:description" content="Browse 84 browser-based utilities for hashes, checksums, encoding, escaping, and image conversion.">
+  <meta property="og:image" content="https://theblackcat98.github.io/Online-Tools/images/catalog-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://theblackcat98.github.io/Online-Tools/images/catalog-preview.png">
+  <link rel="canonical" href="https://theblackcat98.github.io/Online-Tools/">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css?v=12">
+  <link rel="stylesheet" href="css/catalog.css?v=2">
+  <title>Online Tools</title>
+  <script>
+    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-WT6N5R6W6Z');
+      const gaUrl = 'https://www.googletagmanager.com/gtag/js?id=G-WT6N5R6W6Z';
+      const initGTM = () => {
+        if (window.gtmDidInit) return;
+        window.gtmDidInit = true;
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = gaUrl;
+        document.head.appendChild(script);
+      };
+      const initOnInteraction = () => {
+        ['scroll', 'mousemove', 'touchstart'].forEach(type => document.removeEventListener(type, initOnInteraction));
+        initGTM();
+      };
+      ['scroll', 'mousemove', 'touchstart'].forEach(type => {
+        document.addEventListener(type, initOnInteraction, { once: true, passive: true });
+      });
+      document.addEventListener('DOMContentLoaded', () => window.setTimeout(initGTM, 3500), { once: true });
     }
-    window.gtmDidInit = true;
-    var script = document.createElement('script');
-    script.async = true;
-    script.src = gaUrl;
-    document.head.appendChild(script);
-  }
-
-  if (document.addEventListener) {
-    document.addEventListener('DOMContentLoaded', function() {
-      setTimeout(initGTM, 3500);
-    });
-    document.addEventListener('scroll', initGTMOnEvent);
-    document.addEventListener('mousemove', initGTMOnEvent);
-    document.addEventListener('touchstart', initGTMOnEvent);
-  } else {
-    delayScripts.push({
-      src: gaUrl
-    });
-  }
-})();
-</script><link rel="stylesheet" href="css/style.css?v=12"></head><body><header class="navbar"><div class="container"><div class="site-name"><a href="./">Online Tools</a></div><div class="navbar-toggler">Menu</div><div class="navbar-nav flex-1"><div class="nav-item"><div class="nav-dropdown">Hash</div><div class="nav-dropdown-content"><div class="container"><ul class="menu"><li><div class="menu-group">CRC</div></li><li><a href="crc16.html">CRC-16</a></li><li><a href="crc16_checksum.html">CRC-16 File</a></li><li><a href="crc32.html">CRC-32</a></li><li><a href="crc32_checksum.html">CRC-32 File</a></li></ul><ul class="menu"><li><div class="menu-group">MD</div></li><li><a href="md2.html">MD2</a></li><li><a href="md2_file_hash.html">MD2 File</a></li><li><a href="md4.html">MD4</a></li><li><a href="md4_file_hash.html">MD4 File</a></li><li><a href="md5.html">MD5</a></li><li><a href="md5_checksum.html">MD5 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHA1</div></li><li><a href="sha1.html">SHA1</a></li><li><a href="sha1_checksum.html">SHA1 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHA2</div></li><li><a href="sha224.html">SHA224</a></li><li><a href="sha224_checksum.html">SHA224 File</a></li><li><a href="sha256.html">SHA256</a></li><li><a href="sha256_checksum.html">SHA256 File</a></li><li><a href="double_sha256.html">Double SHA256</a></li></ul><ul class="menu"><li><div class="menu-group">SHA2-512</div></li><li><a href="sha384.html">SHA384</a></li><li><a href="sha384_file_hash.html">SHA384 File</a></li><li><a href="sha512.html">SHA512</a></li><li><a href="sha512_file_hash.html">SHA512 File</a></li><li><a href="sha512_224.html">SHA512/224</a></li><li><a href="sha512_224_file_hash.html">SHA512/224 File</a></li><li><a href="sha512_256.html">SHA512/256</a></li><li><a href="sha512_256_file_hash.html">SHA512/256 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHA3</div></li><li><a href="sha3_224.html">SHA3-224</a></li><li><a href="sha3_224_checksum.html">SHA3-224 File</a></li><li><a href="sha3_256.html">SHA3-256</a></li><li><a href="sha3_256_checksum.html">SHA3-256 File</a></li><li><a href="sha3_384.html">SHA3-384</a></li><li><a href="sha3_384_checksum.html">SHA3-384 File</a></li><li><a href="sha3_512.html">SHA3-512</a></li><li><a href="sha3_512_checksum.html">SHA3-512 File</a></li></ul><ul class="menu"><li><div class="menu-group">Keccak</div></li><li><a href="keccak_224.html">Keccak-224</a></li><li><a href="keccak_224_checksum.html">Keccak-224 File</a></li><li><a href="keccak_256.html">Keccak-256</a></li><li><a href="keccak_256_checksum.html">Keccak-256 File</a></li><li><a href="keccak_384.html">Keccak-384</a></li><li><a href="keccak_384_checksum.html">Keccak-384 File</a></li><li><a href="keccak_512.html">Keccak-512</a></li><li><a href="keccak_512_checksum.html">Keccak-512 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHAKE</div></li><li><a href="shake_128.html">SHAKE128</a></li><li><a href="shake_128_checksum.html">SHAKE128 File</a></li><li><a href="shake_256.html">SHAKE256</a></li><li><a href="shake_256_checksum.html">SHAKE256 File</a></li></ul><ul class="menu"><li><div class="menu-group">cSHAKE</div></li><li><a href="cshake128.html">cSHAKE128</a></li><li><a href="cshake128_file_hash.html">cSHAKE128 File</a></li><li><a href="cshake256.html">cSHAKE256</a></li><li><a href="cshake256_file_hash.html">cSHAKE256 File</a></li></ul><ul class="menu"><li><div class="menu-group">KMAC</div></li><li><a href="kmac128.html">KMAC128</a></li><li><a href="kmac128_file_hash.html">KMAC128 File</a></li><li><a href="kmac256.html">KMAC256</a></li><li><a href="kmac256_file_hash.html">KMAC256 File</a></li></ul><ul class="menu"><li><div class="menu-group">RIPEMD</div></li><li><a href="ripemd_128.html">RIPEMD-128</a></li><li><a href="ripemd_128_checksum.html">RIPEMD-128 File</a></li><li><a href="ripemd_160.html">RIPEMD-160</a></li><li><a href="ripemd_160_checksum.html">RIPEMD-160 File</a></li><li><a href="ripemd_256.html">RIPEMD-256</a></li><li><a href="ripemd_256_checksum.html">RIPEMD-256 File</a></li><li><a href="ripemd_320.html">RIPEMD-320</a></li><li><a href="ripemd_320_checksum.html">RIPEMD-320 File</a></li></ul></div></div></div><div class="nav-item"><div class="nav-dropdown">Encoding</div><div class="nav-dropdown-content"><div class="container"><ul class="menu"><li><div class="menu-group">Base32</div></li><li><a href="base32_encode.html">Encode</a></li><li><a href="base32_decode.html">Decode</a></li><li><a href="base32_encode_file.html">File to Base32</a></li><li><a href="base32_decode_file.html">Base32 to File</a></li></ul><ul class="menu"><li><div class="menu-group">Base58</div></li><li><a href="base58_encode.html">Encode</a></li><li><a href="base58_decode.html">Decode</a></li><li><a href="base58_encode_file.html">File to Base58</a></li><li><a href="base58_decode_file.html">Base58 to File</a></li></ul><ul class="menu"><li><div class="menu-group">Base64</div></li><li><a href="base64_encode.html">Encode</a></li><li><a href="base64_decode.html">Decode</a></li><li><a href="base64_encode_file.html">File to Base64</a></li><li><a href="base64_decode_file.html">Base64 to File</a></li></ul><ul class="menu"><li><div class="menu-group">HTML</div></li><li><a href="html_encode.html">Encode</a></li><li><a href="html_decode.html">Decode</a></li></ul><ul class="menu"><li><div class="menu-group">URL</div></li><li><a href="url_encode.html">Encode</a></li><li><a href="url_decode.html">Decode</a></li></ul></div></div></div><div class="nav-item"><div class="nav-dropdown">Apps</div><div class="nav-dropdown-content"><div class="container"><ul class="menu"><li><div class="menu-group">Design</div></li><li><a href="color-token-workshop.html">Color Token Workshop</a></li></ul><ul class="menu"><li><div class="menu-group">Diagrams</div></li><li><a href="mermaid-viewer.html">Mermaid Viewer</a></li></ul><ul class="menu"><li><div class="menu-group">Converters</div></li><li><a href="image-to-ico.html">Image to ICO</a></li><li><a href="svg-to-ico.html">SVG to ICO</a></li><li><a href="png-to-svg.html">PNG to SVG</a></li><li><a href="svg-to-stl.html">SVG to STL</a></li></ul></div></div></div><div class="nav-item"><div class="nav-dropdown">Misc</div><div class="nav-dropdown-content"><div class="container"><ul class="menu"><li><div class="menu-group">Misc</div></li><li><a href="syntax_highlight.html">Syntax Highlight</a></li></ul></div></div></div><div class="nav-item ms-auto"><a class="nav-link" href="https://github.com/theblackcat98/online-tools/issues">Contact</a></div></div></div></header><div id="index"><div class="container px-2"><h2>Hash</h2><hr><div class="d-flex"><ul class="menu"><li><div class="menu-group">CRC</div></li><li><a href="crc16.html">CRC-16</a></li><li><a href="crc16_checksum.html">CRC-16 File</a></li><li><a href="crc32.html">CRC-32</a></li><li><a href="crc32_checksum.html">CRC-32 File</a></li></ul><ul class="menu"><li><div class="menu-group">MD</div></li><li><a href="md2.html">MD2</a></li><li><a href="md2_file_hash.html">MD2 File</a></li><li><a href="md4.html">MD4</a></li><li><a href="md4_file_hash.html">MD4 File</a></li><li><a href="md5.html">MD5</a></li><li><a href="md5_checksum.html">MD5 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHA1</div></li><li><a href="sha1.html">SHA1</a></li><li><a href="sha1_checksum.html">SHA1 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHA2</div></li><li><a href="sha224.html">SHA224</a></li><li><a href="sha224_checksum.html">SHA224 File</a></li><li><a href="sha256.html">SHA256</a></li><li><a href="sha256_checksum.html">SHA256 File</a></li><li><a href="double_sha256.html">Double SHA256</a></li></ul><ul class="menu"><li><div class="menu-group">SHA2-512</div></li><li><a href="sha384.html">SHA384</a></li><li><a href="sha384_file_hash.html">SHA384 File</a></li><li><a href="sha512.html">SHA512</a></li><li><a href="sha512_file_hash.html">SHA512 File</a></li><li><a href="sha512_224.html">SHA512/224</a></li><li><a href="sha512_224_file_hash.html">SHA512/224 File</a></li><li><a href="sha512_256.html">SHA512/256</a></li><li><a href="sha512_256_file_hash.html">SHA512/256 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHA3</div></li><li><a href="sha3_224.html">SHA3-224</a></li><li><a href="sha3_224_checksum.html">SHA3-224 File</a></li><li><a href="sha3_256.html">SHA3-256</a></li><li><a href="sha3_256_checksum.html">SHA3-256 File</a></li><li><a href="sha3_384.html">SHA3-384</a></li><li><a href="sha3_384_checksum.html">SHA3-384 File</a></li><li><a href="sha3_512.html">SHA3-512</a></li><li><a href="sha3_512_checksum.html">SHA3-512 File</a></li></ul><ul class="menu"><li><div class="menu-group">Keccak</div></li><li><a href="keccak_224.html">Keccak-224</a></li><li><a href="keccak_224_checksum.html">Keccak-224 File</a></li><li><a href="keccak_256.html">Keccak-256</a></li><li><a href="keccak_256_checksum.html">Keccak-256 File</a></li><li><a href="keccak_384.html">Keccak-384</a></li><li><a href="keccak_384_checksum.html">Keccak-384 File</a></li><li><a href="keccak_512.html">Keccak-512</a></li><li><a href="keccak_512_checksum.html">Keccak-512 File</a></li></ul><ul class="menu"><li><div class="menu-group">SHAKE</div></li><li><a href="shake_128.html">SHAKE128</a></li><li><a href="shake_128_checksum.html">SHAKE128 File</a></li><li><a href="shake_256.html">SHAKE256</a></li><li><a href="shake_256_checksum.html">SHAKE256 File</a></li></ul><ul class="menu"><li><div class="menu-group">cSHAKE</div></li><li><a href="cshake128.html">cSHAKE128</a></li><li><a href="cshake128_file_hash.html">cSHAKE128 File</a></li><li><a href="cshake256.html">cSHAKE256</a></li><li><a href="cshake256_file_hash.html">cSHAKE256 File</a></li></ul><ul class="menu"><li><div class="menu-group">KMAC</div></li><li><a href="kmac128.html">KMAC128</a></li><li><a href="kmac128_file_hash.html">KMAC128 File</a></li><li><a href="kmac256.html">KMAC256</a></li><li><a href="kmac256_file_hash.html">KMAC256 File</a></li></ul><ul class="menu"><li><div class="menu-group">RIPEMD</div></li><li><a href="ripemd_128.html">RIPEMD-128</a></li><li><a href="ripemd_128_checksum.html">RIPEMD-128 File</a></li><li><a href="ripemd_160.html">RIPEMD-160</a></li><li><a href="ripemd_160_checksum.html">RIPEMD-160 File</a></li><li><a href="ripemd_256.html">RIPEMD-256</a></li><li><a href="ripemd_256_checksum.html">RIPEMD-256 File</a></li><li><a href="ripemd_320.html">RIPEMD-320</a></li><li><a href="ripemd_320_checksum.html">RIPEMD-320 File</a></li></ul></div><h2>Encoding</h2><hr><div class="d-flex"><ul class="menu"><li><div class="menu-group">Base32</div></li><li><a href="base32_encode.html">Encode</a></li><li><a href="base32_decode.html">Decode</a></li><li><a href="base32_encode_file.html">File to Base32</a></li><li><a href="base32_decode_file.html">Base32 to File</a></li></ul><ul class="menu"><li><div class="menu-group">Base58</div></li><li><a href="base58_encode.html">Encode</a></li><li><a href="base58_decode.html">Decode</a></li><li><a href="base58_encode_file.html">File to Base58</a></li><li><a href="base58_decode_file.html">Base58 to File</a></li></ul><ul class="menu"><li><div class="menu-group">Base64</div></li><li><a href="base64_encode.html">Encode</a></li><li><a href="base64_decode.html">Decode</a></li><li><a href="base64_encode_file.html">File to Base64</a></li><li><a href="base64_decode_file.html">Base64 to File</a></li></ul><ul class="menu"><li><div class="menu-group">HTML</div></li><li><a href="html_encode.html">Encode</a></li><li><a href="html_decode.html">Decode</a></li></ul><ul class="menu"><li><div class="menu-group">URL</div></li><li><a href="url_encode.html">Encode</a></li><li><a href="url_decode.html">Decode</a></li></ul></div><h2>Apps</h2><hr><div class="d-flex"><ul class="menu"><li><div class="menu-group">Design</div></li><li><a href="color-token-workshop.html">Color Token Workshop</a></li></ul><ul class="menu"><li><div class="menu-group">Diagrams</div></li><li><a href="mermaid-viewer.html">Mermaid Viewer</a></li></ul><ul class="menu"><li><div class="menu-group">Converters</div></li><li><a href="image-to-ico.html">Image to ICO</a></li><li><a href="svg-to-ico.html">SVG to ICO</a></li><li><a href="png-to-svg.html">PNG to SVG</a></li><li><a href="svg-to-stl.html">SVG to STL</a></li></ul></div><h2>Misc</h2><hr><div class="d-flex"><ul class="menu"><li><div class="menu-group">Misc</div></li><li><a href="syntax_highlight.html">Syntax Highlight</a></li></ul></div></div></div><footer class="footer"><div class="copyright">&copy; 2015-2023 Online Tools</div></footer><script src="https://code.jquery.com/jquery-1.10.1.min.js" defer></script><script src="js/main.js?v=17" defer></script></body></html>
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to tools</a>
+  <header class="catalog-header">
+    <div class="container catalog-header__inner">
+      <a class="catalog-brand" href="./">
+        <img src="images/logo.png" alt="" width="30" height="30">
+        <span>Online Tools</span>
+      </a>
+      <a class="catalog-repo-link" href="https://github.com/Theblackcat98/Online-Tools">View repository</a>
+    </div>
+  </header>
+  <main class="container catalog-main" id="main">
+    <section class="catalog-intro" aria-labelledby="page-title">
+      <h1 id="page-title">Find the tool you need.</h1>
+      <p>Browse 84 tools for hashes, encoding, and image conversion.</p>
+    </section>
+    <section class="catalog-controls" data-catalog-controls aria-label="Find and filter tools" hidden>
+      <label class="catalog-search-label" for="tool-search">Search tools</label>
+      <div class="catalog-search-wrap">
+        <svg class="catalog-search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input class="catalog-search" id="tool-search" type="search" autocomplete="off" placeholder="Search tools or algorithms">
+      </div>
+      <span class="catalog-filter-label">Browse by category</span>
+      <div class="catalog-filters" role="group" aria-label="Catalog filters">
+          <button class="catalog-filter" type="button" data-filter="all" aria-pressed="true">All tools <span class="catalog-filter-count" aria-hidden="true">84</span></button>
+          <button class="catalog-filter-toggle" id="catalog-filter-toggle" type="button" aria-controls="catalog-category-filters" aria-expanded="false">Filter</button>
+          <div class="catalog-category-filters" id="catalog-category-filters" role="group" aria-label="Filter by category">
+            <button class="catalog-filter" type="button" data-filter="image" aria-pressed="false">Image and graphics <span class="catalog-filter-count" aria-hidden="true">4</span></button>
+            <button class="catalog-filter" type="button" data-filter="encoding" aria-pressed="false">Encoding and escaping <span class="catalog-filter-count" aria-hidden="true">16</span></button>
+            <button class="catalog-filter" type="button" data-filter="hash" aria-pressed="false">Hashes and checksums <span class="catalog-filter-count" aria-hidden="true">61</span></button>
+            <button class="catalog-filter" type="button" data-filter="other" aria-pressed="false">Other <span class="catalog-filter-count" aria-hidden="true">1</span></button>
+            <button class="catalog-filter" type="button" data-filter="moved" aria-pressed="false">Moved to TheBlackCat <span class="catalog-filter-count" aria-hidden="true">2</span></button>
+          </div>
+      </div>
+      <div class="catalog-result-row">
+        <p class="catalog-result-count" id="catalog-result-count" role="status" aria-live="polite">Showing 84 tools</p>
+        <button class="catalog-clear" id="catalog-clear" type="button" aria-label="Clear search and filters" hidden>Clear filters</button>
+      </div>
+    </section>
+    <noscript><p>All tools are listed below. Enable JavaScript to search and filter the catalog.</p></noscript>
+    <div id="catalog-sections">
+      <section class="catalog-section" id="image-and-graphics" data-tool-section aria-labelledby="heading-image">
+        <div class="catalog-section__heading">
+          <h2 id="heading-image">Image and graphics</h2>
+          <span class="catalog-section__count">4 tools</span>
+        </div>
+        <div class="catalog-grid">
+        <a class="tool-card" data-tool-card data-category="image" data-search="image to ico convert any image (png, jpg, webp, gif, bmp, svg) to a multi-size windows .ico file, entirely in your browser. image converter image-to-ico image and graphics" href="image-to-ico.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/image-to-ico.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Image converter</span>
+            <h3 class="tool-card__title">Image to ICO</h3>
+            <span class="tool-card__description">Convert any image (PNG, JPG, WebP, GIF, BMP, SVG) to a multi-size Windows .ico file, entirely in your browser.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="image" data-search="svg to ico convert an svg file to a multi-size windows .ico file, entirely in your browser. image converter svg-to-ico image and graphics" href="svg-to-ico.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/svg-to-ico.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Image converter</span>
+            <h3 class="tool-card__title">SVG to ICO</h3>
+            <span class="tool-card__description">Convert an SVG file to a multi-size Windows .ico file, entirely in your browser.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="image" data-search="png to svg trace a png (or jpg/webp) into a real vector svg with imagetracer, entirely in your browser. image converter png-to-svg image and graphics" href="png-to-svg.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/png-to-svg.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Image converter</span>
+            <h3 class="tool-card__title">PNG to SVG</h3>
+            <span class="tool-card__description">Trace a PNG (or JPG/WebP) into a real vector SVG with ImageTracer, entirely in your browser.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="image" data-search="svg to stl extrude an svg into a printable 3d stl file, entirely in your browser. image converter svg-to-stl image and graphics" href="svg-to-stl.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/svg-to-stl.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Image converter</span>
+            <h3 class="tool-card__title">SVG to STL</h3>
+            <span class="tool-card__description">Extrude an SVG into a printable 3D STL file, entirely in your browser.</span>
+          </div>
+        </a>
+        </div>
+      </section>
+      <section class="catalog-section" id="encoding-and-escaping" data-tool-section aria-labelledby="heading-encoding">
+        <div class="catalog-section__heading">
+          <h2 id="heading-encoding">Encoding and escaping</h2>
+          <span class="catalog-section__count">16 tools</span>
+        </div>
+        <div class="catalog-grid">
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="base32 encode encode text or binary input as base32. base32 · text encoder base32_encode encoding and escaping" href="base32_encode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base32_encode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base32 · Text encoder</span>
+            <h3 class="tool-card__title">Base32 Encode</h3>
+            <span class="tool-card__description">Encode text or binary input as Base32.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="base32 decode decode base32 text into its original content. base32 · text decoder base32_decode encoding and escaping" href="base32_decode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base32_decode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base32 · Text decoder</span>
+            <h3 class="tool-card__title">Base32 Decode</h3>
+            <span class="tool-card__description">Decode Base32 text into its original content.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="encode file to base32 encode a local file as base32 text. base32 · file encoder base32_encode_file encoding and escaping" href="base32_encode_file.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base32_encode_file.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base32 · File encoder</span>
+            <h3 class="tool-card__title">Encode File to Base32</h3>
+            <span class="tool-card__description">Encode a local file as Base32 text.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="decode base32 to file decode base32 data and download the result as a file. base32 · file decoder base32_decode_file encoding and escaping" href="base32_decode_file.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base32_decode_file.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base32 · File decoder</span>
+            <h3 class="tool-card__title">Decode Base32 to File</h3>
+            <span class="tool-card__description">Decode Base32 data and download the result as a file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="base58 encode encode text or binary input as base58. base58 · text encoder base58_encode encoding and escaping" href="base58_encode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base58_encode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base58 · Text encoder</span>
+            <h3 class="tool-card__title">Base58 Encode</h3>
+            <span class="tool-card__description">Encode text or binary input as Base58.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="base58 decode decode base58 text into its original content. base58 · text decoder base58_decode encoding and escaping" href="base58_decode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base58_decode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base58 · Text decoder</span>
+            <h3 class="tool-card__title">Base58 Decode</h3>
+            <span class="tool-card__description">Decode Base58 text into its original content.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="encode file to base58 encode a local file as base58 text. base58 · file encoder base58_encode_file encoding and escaping" href="base58_encode_file.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base58_encode_file.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base58 · File encoder</span>
+            <h3 class="tool-card__title">Encode File to Base58</h3>
+            <span class="tool-card__description">Encode a local file as Base58 text.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="decode base58 to file decode base58 data and download the result as a file. base58 · file decoder base58_decode_file encoding and escaping" href="base58_decode_file.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base58_decode_file.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base58 · File decoder</span>
+            <h3 class="tool-card__title">Decode Base58 to File</h3>
+            <span class="tool-card__description">Decode Base58 data and download the result as a file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="base64 encode encode text or binary input as base64. base64 · text encoder base64_encode encoding and escaping" href="base64_encode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base64_encode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base64 · Text encoder</span>
+            <h3 class="tool-card__title">Base64 Encode</h3>
+            <span class="tool-card__description">Encode text or binary input as Base64.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="base64 decode decode base64 text into its original content. base64 · text decoder base64_decode encoding and escaping" href="base64_decode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base64_decode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base64 · Text decoder</span>
+            <h3 class="tool-card__title">Base64 Decode</h3>
+            <span class="tool-card__description">Decode Base64 text into its original content.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="encode file to base64 encode a local file as base64 text. base64 · file encoder base64_encode_file encoding and escaping" href="base64_encode_file.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base64_encode_file.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base64 · File encoder</span>
+            <h3 class="tool-card__title">Encode File to Base64</h3>
+            <span class="tool-card__description">Encode a local file as Base64 text.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="decode base64 to file decode base64 data and download the result as a file. base64 · file decoder base64_decode_file encoding and escaping" href="base64_decode_file.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/base64_decode_file.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Base64 · File decoder</span>
+            <h3 class="tool-card__title">Decode Base64 to File</h3>
+            <span class="tool-card__description">Decode Base64 data and download the result as a file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="html encode / escape escape special characters as html entities. html · escape html_encode encoding and escaping" href="html_encode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/html_encode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">HTML · Escape</span>
+            <h3 class="tool-card__title">HTML Encode / Escape</h3>
+            <span class="tool-card__description">Escape special characters as HTML entities.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="html decode / unescape decode html entities back into readable characters. html · unescape html_decode encoding and escaping" href="html_decode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/html_decode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">HTML · Unescape</span>
+            <h3 class="tool-card__title">HTML Decode / Unescape</h3>
+            <span class="tool-card__description">Decode HTML entities back into readable characters.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="url encode percent-encode text for use in urls. url · encode url_encode encoding and escaping" href="url_encode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/url_encode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">URL · Encode</span>
+            <h3 class="tool-card__title">URL Encode</h3>
+            <span class="tool-card__description">Percent-encode text for use in URLs.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="encoding" data-search="url decode decode percent-encoded text from a url. url · decode url_decode encoding and escaping" href="url_decode.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/url_decode.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">URL · Decode</span>
+            <h3 class="tool-card__title">URL Decode</h3>
+            <span class="tool-card__description">Decode percent-encoded text from a URL.</span>
+          </div>
+        </a>
+        </div>
+      </section>
+      <section class="catalog-section" id="hashes-and-checksums" data-tool-section aria-labelledby="heading-hash">
+        <div class="catalog-section__heading">
+          <h2 id="heading-hash">Hashes and checksums</h2>
+          <span class="catalog-section__count">61 tools</span>
+        </div>
+        <div class="catalog-grid">
+        <a class="tool-card" data-tool-card data-category="hash" data-search="md2 hash text or binary input with md2. md · text hash md2 hashes and checksums" href="md2.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/md2.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">MD · Text hash</span>
+            <h3 class="tool-card__title">MD2</h3>
+            <span class="tool-card__description">Hash text or binary input with MD2.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="md2 file hash calculate the md2 digest for a local file. md · file hash md2_file_hash hashes and checksums" href="md2_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/md2_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">MD · File hash</span>
+            <h3 class="tool-card__title">MD2 File Hash</h3>
+            <span class="tool-card__description">Calculate the MD2 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="md4 hash text or binary input with md4. md · text hash md4 hashes and checksums" href="md4.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/md4.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">MD · Text hash</span>
+            <h3 class="tool-card__title">MD4</h3>
+            <span class="tool-card__description">Hash text or binary input with MD4.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="md4 file hash calculate the md4 digest for a local file. md · file hash md4_file_hash hashes and checksums" href="md4_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/md4_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">MD · File hash</span>
+            <h3 class="tool-card__title">MD4 File Hash</h3>
+            <span class="tool-card__description">Calculate the MD4 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="md5 hash text or binary input with md5. md · text hash md5 hashes and checksums" href="md5.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/md5.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">MD · Text hash</span>
+            <h3 class="tool-card__title">MD5</h3>
+            <span class="tool-card__description">Hash text or binary input with MD5.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="md5 file checksum calculate the md5 digest for a local file. md · file hash md5_checksum hashes and checksums" href="md5_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/md5_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">MD · File hash</span>
+            <h3 class="tool-card__title">MD5 File Checksum</h3>
+            <span class="tool-card__description">Calculate the MD5 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha1 hash text or binary input with sha1. sha-1 and sha-2 · text hash sha1 hashes and checksums" href="sha1.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha1.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA1</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA1.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha1 file checksum calculate the sha1 digest for a local file. sha-1 and sha-2 · file hash sha1_checksum hashes and checksums" href="sha1_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha1_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA1 File Checksum</h3>
+            <span class="tool-card__description">Calculate the SHA1 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha224 hash text or binary input with sha224. sha-1 and sha-2 · text hash sha224 hashes and checksums" href="sha224.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha224.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA224</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA224.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha224 file hash calculate the sha224 digest for a local file. sha-1 and sha-2 · file hash sha224_checksum hashes and checksums" href="sha224_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha224_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA224 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA224 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha256 hash text or binary input with sha256. sha-1 and sha-2 · text hash sha256 hashes and checksums" href="sha256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA256</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha256 file checksum calculate the sha256 digest for a local file. sha-1 and sha-2 · file hash sha256_checksum hashes and checksums" href="sha256_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha256_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA256 File Checksum</h3>
+            <span class="tool-card__description">Calculate the SHA256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha384 hash text or binary input with sha384. sha-1 and sha-2 · text hash sha384 hashes and checksums" href="sha384.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha384.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA384</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA384.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha384 file hash calculate the sha384 digest for a local file. sha-1 and sha-2 · file hash sha384_file_hash hashes and checksums" href="sha384_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha384_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA384 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA384 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha512 hash text or binary input with sha512. sha-1 and sha-2 · text hash sha512 hashes and checksums" href="sha512.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha512.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA512</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA512.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha512 file hash calculate the sha512 digest for a local file. sha-1 and sha-2 · file hash sha512_file_hash hashes and checksums" href="sha512_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha512_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA512 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA512 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha512/224 hash text or binary input with sha512/224. sha-1 and sha-2 · text hash sha512_224 hashes and checksums" href="sha512_224.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha512_224.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA512/224</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA512/224.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha512/224 file hash calculate the sha512/224 digest for a local file. sha-1 and sha-2 · file hash sha512_224_file_hash hashes and checksums" href="sha512_224_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha512_224_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA512/224 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA512/224 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha512/256 hash text or binary input with sha512/256. sha-1 and sha-2 · text hash sha512_256 hashes and checksums" href="sha512_256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha512_256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">SHA512/256</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA512/256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha512/256 file hash calculate the sha512/256 digest for a local file. sha-1 and sha-2 · file hash sha512_256_file_hash hashes and checksums" href="sha512_256_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha512_256_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · File hash</span>
+            <h3 class="tool-card__title">SHA512/256 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA512/256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="double sha256 hash text or binary input with sha-256 twice. sha-1 and sha-2 · text hash double_sha256 hashes and checksums" href="double_sha256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/double_sha256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-1 and SHA-2 · Text hash</span>
+            <h3 class="tool-card__title">Double SHA256</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA-256 twice.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-224 hash text or binary input with sha3-224. sha-3 · text hash sha3_224 hashes and checksums" href="sha3_224.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_224.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · Text hash</span>
+            <h3 class="tool-card__title">SHA3-224</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA3-224.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-224 file hash calculate the sha3-224 digest for a local file. sha-3 · file hash sha3_224_checksum hashes and checksums" href="sha3_224_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_224_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · File hash</span>
+            <h3 class="tool-card__title">SHA3-224 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA3-224 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-256 hash text or binary input with sha3-256. sha-3 · text hash sha3_256 hashes and checksums" href="sha3_256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · Text hash</span>
+            <h3 class="tool-card__title">SHA3-256</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA3-256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-256 file hash calculate the sha3-256 digest for a local file. sha-3 · file hash sha3_256_checksum hashes and checksums" href="sha3_256_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_256_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · File hash</span>
+            <h3 class="tool-card__title">SHA3-256 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA3-256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-384 hash text or binary input with sha3-384. sha-3 · text hash sha3_384 hashes and checksums" href="sha3_384.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_384.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · Text hash</span>
+            <h3 class="tool-card__title">SHA3-384</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA3-384.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-384 file hash calculate the sha3-384 digest for a local file. sha-3 · file hash sha3_384_checksum hashes and checksums" href="sha3_384_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_384_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · File hash</span>
+            <h3 class="tool-card__title">SHA3-384 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA3-384 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-512 hash text or binary input with sha3-512. sha-3 · text hash sha3_512 hashes and checksums" href="sha3_512.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_512.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · Text hash</span>
+            <h3 class="tool-card__title">SHA3-512</h3>
+            <span class="tool-card__description">Hash text or binary input with SHA3-512.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="sha3-512 file hash calculate the sha3-512 digest for a local file. sha-3 · file hash sha3_512_checksum hashes and checksums" href="sha3_512_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/sha3_512_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHA-3 · File hash</span>
+            <h3 class="tool-card__title">SHA3-512 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHA3-512 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-224 hash text or binary input with keccak-224. keccak · text hash keccak_224 hashes and checksums" href="keccak_224.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_224.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · Text hash</span>
+            <h3 class="tool-card__title">Keccak-224</h3>
+            <span class="tool-card__description">Hash text or binary input with Keccak-224.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-224 file hash calculate the keccak-224 digest for a local file. keccak · file hash keccak_224_checksum hashes and checksums" href="keccak_224_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_224_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · File hash</span>
+            <h3 class="tool-card__title">Keccak-224 File Hash</h3>
+            <span class="tool-card__description">Calculate the Keccak-224 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-256 hash text or binary input with keccak-256. keccak · text hash keccak_256 hashes and checksums" href="keccak_256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · Text hash</span>
+            <h3 class="tool-card__title">Keccak-256</h3>
+            <span class="tool-card__description">Hash text or binary input with Keccak-256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-256 file hash calculate the keccak-256 digest for a local file. keccak · file hash keccak_256_checksum hashes and checksums" href="keccak_256_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_256_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · File hash</span>
+            <h3 class="tool-card__title">Keccak-256 File Hash</h3>
+            <span class="tool-card__description">Calculate the Keccak-256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-384 hash text or binary input with keccak-384. keccak · text hash keccak_384 hashes and checksums" href="keccak_384.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_384.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · Text hash</span>
+            <h3 class="tool-card__title">Keccak-384</h3>
+            <span class="tool-card__description">Hash text or binary input with Keccak-384.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-384 file hash calculate the keccak-384 digest for a local file. keccak · file hash keccak_384_checksum hashes and checksums" href="keccak_384_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_384_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · File hash</span>
+            <h3 class="tool-card__title">Keccak-384 File Hash</h3>
+            <span class="tool-card__description">Calculate the Keccak-384 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-512 hash text or binary input with keccak-512. keccak · text hash keccak_512 hashes and checksums" href="keccak_512.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_512.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · Text hash</span>
+            <h3 class="tool-card__title">Keccak-512</h3>
+            <span class="tool-card__description">Hash text or binary input with Keccak-512.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="keccak-512 file hash calculate the keccak-512 digest for a local file. keccak · file hash keccak_512_checksum hashes and checksums" href="keccak_512_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/keccak_512_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Keccak · File hash</span>
+            <h3 class="tool-card__title">Keccak-512 File Hash</h3>
+            <span class="tool-card__description">Calculate the Keccak-512 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="shake128 hash text or binary input with shake128. shake and derived · text hash shake_128 hashes and checksums" href="shake_128.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/shake_128.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · Text hash</span>
+            <h3 class="tool-card__title">SHAKE128</h3>
+            <span class="tool-card__description">Hash text or binary input with SHAKE128.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="shake128 file hash calculate the shake128 digest for a local file. shake and derived · file hash shake_128_checksum hashes and checksums" href="shake_128_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/shake_128_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · File hash</span>
+            <h3 class="tool-card__title">SHAKE128 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHAKE128 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="shake256 hash text or binary input with shake256. shake and derived · text hash shake_256 hashes and checksums" href="shake_256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/shake_256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · Text hash</span>
+            <h3 class="tool-card__title">SHAKE256</h3>
+            <span class="tool-card__description">Hash text or binary input with SHAKE256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="shake256 file hash calculate the shake256 digest for a local file. shake and derived · file hash shake_256_checksum hashes and checksums" href="shake_256_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/shake_256_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · File hash</span>
+            <h3 class="tool-card__title">SHAKE256 File Hash</h3>
+            <span class="tool-card__description">Calculate the SHAKE256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="cshake128 hash text or binary input with cshake128. shake and derived · text hash cshake128 hashes and checksums" href="cshake128.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/cshake128.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · Text hash</span>
+            <h3 class="tool-card__title">cSHAKE128</h3>
+            <span class="tool-card__description">Hash text or binary input with cSHAKE128.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="cshake128 file hash calculate the cshake128 digest for a local file. shake and derived · file hash cshake128_file_hash hashes and checksums" href="cshake128_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/cshake128_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · File hash</span>
+            <h3 class="tool-card__title">cSHAKE128 File Hash</h3>
+            <span class="tool-card__description">Calculate the cSHAKE128 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="cshake256 hash text or binary input with cshake256. shake and derived · text hash cshake256 hashes and checksums" href="cshake256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/cshake256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · Text hash</span>
+            <h3 class="tool-card__title">cSHAKE256</h3>
+            <span class="tool-card__description">Hash text or binary input with cSHAKE256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="cshake256 file hash calculate the cshake256 digest for a local file. shake and derived · file hash cshake256_file_hash hashes and checksums" href="cshake256_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/cshake256_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · File hash</span>
+            <h3 class="tool-card__title">cSHAKE256 File Hash</h3>
+            <span class="tool-card__description">Calculate the cSHAKE256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="kmac128 hash text or binary input with kmac128. shake and derived · text hash kmac128 hashes and checksums" href="kmac128.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/kmac128.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · Text hash</span>
+            <h3 class="tool-card__title">KMAC128</h3>
+            <span class="tool-card__description">Hash text or binary input with KMAC128.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="kmac128 file hash calculate the kmac128 digest for a local file. shake and derived · file hash kmac128_file_hash hashes and checksums" href="kmac128_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/kmac128_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · File hash</span>
+            <h3 class="tool-card__title">KMAC128 File Hash</h3>
+            <span class="tool-card__description">Calculate the KMAC128 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="kmac256 hash text or binary input with kmac256. shake and derived · text hash kmac256 hashes and checksums" href="kmac256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/kmac256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · Text hash</span>
+            <h3 class="tool-card__title">KMAC256</h3>
+            <span class="tool-card__description">Hash text or binary input with KMAC256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="kmac256 file hash calculate the kmac256 digest for a local file. shake and derived · file hash kmac256_file_hash hashes and checksums" href="kmac256_file_hash.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/kmac256_file_hash.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">SHAKE and derived · File hash</span>
+            <h3 class="tool-card__title">KMAC256 File Hash</h3>
+            <span class="tool-card__description">Calculate the KMAC256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-128 hash text or binary input with ripemd-128. ripemd · text hash ripemd_128 hashes and checksums" href="ripemd_128.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_128.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · Text hash</span>
+            <h3 class="tool-card__title">RIPEMD-128</h3>
+            <span class="tool-card__description">Hash text or binary input with RIPEMD-128.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-128 file checksum calculate the ripemd-128 digest for a local file. ripemd · file hash ripemd_128_checksum hashes and checksums" href="ripemd_128_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_128_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · File hash</span>
+            <h3 class="tool-card__title">RIPEMD-128 File Checksum</h3>
+            <span class="tool-card__description">Calculate the RIPEMD-128 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-160 hash text or binary input with ripemd-160. ripemd · text hash ripemd_160 hashes and checksums" href="ripemd_160.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_160.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · Text hash</span>
+            <h3 class="tool-card__title">RIPEMD-160</h3>
+            <span class="tool-card__description">Hash text or binary input with RIPEMD-160.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-160 file checksum calculate the ripemd-160 digest for a local file. ripemd · file hash ripemd_160_checksum hashes and checksums" href="ripemd_160_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_160_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · File hash</span>
+            <h3 class="tool-card__title">RIPEMD-160 File Checksum</h3>
+            <span class="tool-card__description">Calculate the RIPEMD-160 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-256 hash text or binary input with ripemd-256. ripemd · text hash ripemd_256 hashes and checksums" href="ripemd_256.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_256.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · Text hash</span>
+            <h3 class="tool-card__title">RIPEMD-256</h3>
+            <span class="tool-card__description">Hash text or binary input with RIPEMD-256.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-256 file checksum calculate the ripemd-256 digest for a local file. ripemd · file hash ripemd_256_checksum hashes and checksums" href="ripemd_256_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_256_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · File hash</span>
+            <h3 class="tool-card__title">RIPEMD-256 File Checksum</h3>
+            <span class="tool-card__description">Calculate the RIPEMD-256 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-320 hash text or binary input with ripemd-320. ripemd · text hash ripemd_320 hashes and checksums" href="ripemd_320.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_320.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · Text hash</span>
+            <h3 class="tool-card__title">RIPEMD-320</h3>
+            <span class="tool-card__description">Hash text or binary input with RIPEMD-320.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="ripemd-320 file checksum calculate the ripemd-320 digest for a local file. ripemd · file hash ripemd_320_checksum hashes and checksums" href="ripemd_320_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/ripemd_320_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">RIPEMD · File hash</span>
+            <h3 class="tool-card__title">RIPEMD-320 File Checksum</h3>
+            <span class="tool-card__description">Calculate the RIPEMD-320 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="crc-16 hash text or binary input with crc-16. crc · text hash crc16 hashes and checksums" href="crc16.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/crc16.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">CRC · Text hash</span>
+            <h3 class="tool-card__title">CRC-16</h3>
+            <span class="tool-card__description">Hash text or binary input with CRC-16.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="crc-16 file checksum calculate the crc-16 digest for a local file. crc · file hash crc16_checksum hashes and checksums" href="crc16_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/crc16_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">CRC · File hash</span>
+            <h3 class="tool-card__title">CRC-16 File Checksum</h3>
+            <span class="tool-card__description">Calculate the CRC-16 digest for a local file.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="crc-32 hash text or binary input with crc-32. crc · text hash crc32 hashes and checksums" href="crc32.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/crc32.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">CRC · Text hash</span>
+            <h3 class="tool-card__title">CRC-32</h3>
+            <span class="tool-card__description">Hash text or binary input with CRC-32.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="hash" data-search="crc-32 file checksum calculate the crc-32 digest for a local file. crc · file hash crc32_checksum hashes and checksums" href="crc32_checksum.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/crc32_checksum.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">CRC · File hash</span>
+            <h3 class="tool-card__title">CRC-32 File Checksum</h3>
+            <span class="tool-card__description">Calculate the CRC-32 digest for a local file.</span>
+          </div>
+        </a>
+        </div>
+      </section>
+      <section class="catalog-section" id="other" data-tool-section aria-labelledby="heading-other">
+        <div class="catalog-section__heading">
+          <h2 id="heading-other">Other</h2>
+          <span class="catalog-section__count">1 tool</span>
+        </div>
+        <div class="catalog-grid">
+        <a class="tool-card" data-tool-card data-category="other" data-search="syntax highlight highlight source code with syntax-aware colors for many programming languages. developer tool syntax_highlight other" href="syntax_highlight.html">
+          <img class="tool-card__preview" src="images/tool-thumbnails/syntax_highlight.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Developer tool</span>
+            <h3 class="tool-card__title">Syntax Highlight</h3>
+            <span class="tool-card__description">Highlight source code with syntax-aware colors for many programming languages.</span>
+          </div>
+        </a>
+        </div>
+      </section>
+      <section class="catalog-section" id="moved-to-theblackcat" data-tool-section aria-labelledby="heading-moved">
+        <div class="catalog-section__heading">
+          <h2 id="heading-moved">Moved to TheBlackCat</h2>
+          <span class="catalog-section__count">2 tools</span>
+        </div>
+        <div class="catalog-grid">
+        <a class="tool-card" data-tool-card data-category="moved" data-search="color token workshop this tool now lives on theblackcat. open the current version there. now on theblackcat color-token-workshop moved to theblackcat" href="https://theblackcat98.github.io/TheBlackCat/color-token-workshop/">
+          <img class="tool-card__preview" src="images/tool-thumbnails/color-token-workshop.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Now on TheBlackCat</span>
+            <h3 class="tool-card__title">Color Token Workshop</h3>
+            <span class="tool-card__description">This tool now lives on TheBlackCat. Open the current version there.</span>
+          </div>
+        </a>
+        <a class="tool-card" data-tool-card data-category="moved" data-search="mermaid viewer this tool now lives on theblackcat. open the current version there. now on theblackcat mermaid-viewer moved to theblackcat" href="https://theblackcat98.github.io/TheBlackCat/mermaid-viewer/">
+          <img class="tool-card__preview" src="images/tool-thumbnails/mermaid-viewer.webp" alt="" width="480" height="270" loading="lazy" decoding="async">
+          <div class="tool-card__body">
+            <span class="tool-card__family">Now on TheBlackCat</span>
+            <h3 class="tool-card__title">Mermaid Viewer</h3>
+            <span class="tool-card__description">This tool now lives on TheBlackCat. Open the current version there.</span>
+          </div>
+        </a>
+        </div>
+      </section>
+    </div>
+    <section class="catalog-empty" id="catalog-empty" hidden aria-labelledby="empty-title">
+      <h2 id="empty-title">No matching tools</h2>
+      <p>Try a different search, or clear the current filters.</p>
+    </section>
+  </main>
+  <footer class="catalog-footer">&copy; 2015&ndash;2026 Online Tools &middot; <a href="https://github.com/Theblackcat98/Online-Tools/issues">Report an issue</a></footer>
+  <script src="js/catalog.js?v=1" defer></script>
+</body>
+</html>
